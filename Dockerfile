@@ -4,7 +4,7 @@
 FROM debian:trixie-20261027 AS builder
 
 ENV V_RStudio=R-4.6.2
-ENV V_ShinyServer=v1.5.24.1047
+ENV V_ShinyServer=v1.5.25.1059
 
 # Parallelism for the native builds. Defaults are conservative (small ARM
 # devices); override for fast hosts, e.g. --build-arg R_BUILD_JOBS=16
